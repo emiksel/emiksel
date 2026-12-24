@@ -12,7 +12,7 @@ I founded and run IRCnet2, working with fellow operators to keep its servers con
 
 ## [IRCnet](https://ircnet.com/)
 
-I manage and maintain IRCnet’s SASL authentication service across the network. I also administer an IRC hub and several IRC servers, keeping them connected and available to users.
+As part of the IRCnet team, I look after the network’s SASL service, an IRC hub and several IRC servers.
 
 [IRCnet](https://ircnet.com/) &nbsp; · &nbsp; [Web chat](https://ircnet.chat/) &nbsp; · &nbsp; [SASL setup guide](https://www.ircnet.com/sasl) &nbsp; · &nbsp; [Register an account](https://sasl.ircnet.com/register)
 
