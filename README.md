@@ -12,11 +12,11 @@ I founded IRCnet2 and work with fellow operators to keep its servers connected. 
 
 [Network website](https://ircnet2.com/) &nbsp; · &nbsp; [Web chat](https://ircnet2.chat/)
 
-## [IRCnet SASL](https://www.ircnet.com/sasl)
+## [IRCnet](https://ircnet.com/)
 
-**SASL Team Member**
+**SASL & IRC Server Administrator**
 
-I help maintain the authentication services that let users sign in to IRCnet as they connect.
+I manage and maintain IRCnet’s SASL authentication service across the network. I also administer an IRC hub and several IRC servers, keeping them connected and available to users.
 
 [IRCnet](https://ircnet.com/) &nbsp; · &nbsp; [Web chat](https://ircnet.chat/) &nbsp; · &nbsp; [SASL setup guide](https://www.ircnet.com/sasl) &nbsp; · &nbsp; [Register an account](https://sasl.ircnet.com/register)
 
