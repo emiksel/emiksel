@@ -18,7 +18,7 @@ I founded IRCnet2 and work with fellow operators to keep its servers connected. 
 
 I help maintain the authentication services that let users sign in to IRCnet as they connect.
 
-[IRCnet](https://ircnet.com/) &nbsp; · &nbsp; [SASL setup guide](https://www.ircnet.com/sasl) &nbsp; · &nbsp; [Register an account](https://sasl.ircnet.com/register)
+[IRCnet](https://ircnet.com/) &nbsp; · &nbsp; [Web chat](https://ircnet.chat/) &nbsp; · &nbsp; [SASL setup guide](https://www.ircnet.com/sasl) &nbsp; · &nbsp; [Register an account](https://sasl.ircnet.com/register)
 
 ## [FREAKSHELLS](https://freakshells.net/)
 
