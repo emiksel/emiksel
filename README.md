@@ -6,15 +6,11 @@ I work on IRC infrastructure, from network administration and authentication to 
 
 ## [IRCnet2](https://ircnet2.com/)
 
-**Founder & Network Administrator**
-
-I founded IRCnet2 and work with fellow operators to keep its servers connected. The network supports encrypted connections and SASL authentication.
+I founded and run IRCnet2, working with fellow operators to keep its servers connected. The network supports encrypted connections and SASL authentication.
 
 [Network website](https://ircnet2.com/) &nbsp; · &nbsp; [Web chat](https://ircnet2.chat/)
 
 ## [IRCnet](https://ircnet.com/)
-
-**SASL & IRC Server Administrator**
 
 I manage and maintain IRCnet’s SASL authentication service across the network. I also administer an IRC hub and several IRC servers, keeping them connected and available to users.
 
@@ -22,19 +18,15 @@ I manage and maintain IRCnet’s SASL authentication service across the network.
 
 ## [FREAKSHELLS](https://freakshells.net/)
 
-**Founder & Administrator**
-
 <p align="center">
   <a href="https://freakshells.net/"><img src="FREAKSHELLS.png" width="380" alt="FREAKSHELLS"></a>
 </p>
 
-I run **FREAKSHELLS** as a hosted IRC service powered by [The Lounge](https://thelounge.chat/). Close your browser and your IRC session stays connected. Sign back in from your phone or desktop to pick up where you left off.
+I started and now run **FREAKSHELLS**, a hosted IRC service powered by [The Lounge](https://thelounge.chat/). Close your browser and your IRC session stays connected. Sign back in from your phone or desktop to pick up where you left off.
 
 [Website](https://freakshells.net/) &nbsp; · &nbsp; [Open web client](https://login.freakshells.net/) &nbsp; · &nbsp; [Create an account](https://register.freakshells.net/)
 
 ## [MATRIX for Irssi](https://github.com/emiksel/matrix-irssi)
-
-**Creator & Developer**
 
 <p align="center">
   <a href="https://matrix.ipv4.pl/"><img src="https://raw.githubusercontent.com/emiksel/matrix-irssi/v5.2.0/website/assets/social.jpg" width="380" alt="MATRIX for Irssi — Experience IRC differently"></a>
