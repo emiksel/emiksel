@@ -1,14 +1,46 @@
-[![MATRIX for Irssi — Experience IRC differently](https://raw.githubusercontent.com/emiksel/matrix-irssi/v5.2.0/website/assets/social.jpg)](https://matrix.ipv4.pl/)
-
 # mxl
 
-I work on IRCnet infrastructure and build tools for people who use IRC from a terminal.
+I work on IRC infrastructure, from network administration and authentication to the clients people use in their browsers and terminals.
 
-<kbd>IRCnet</kbd> &nbsp; <kbd>Linux</kbd> &nbsp; <kbd>Networking</kbd> &nbsp; <kbd>Perl</kbd> &nbsp; <kbd>Python</kbd>
+<kbd>IRC</kbd> &nbsp; <kbd>SASL</kbd> &nbsp; <kbd>Linux</kbd> &nbsp; <kbd>Debian</kbd> &nbsp; <kbd>Networking</kbd> &nbsp; <kbd>Perl</kbd> &nbsp; <kbd>Python</kbd>
+
+## [IRCnet2](https://ircnet2.com/)
+
+**Founder & Network Administrator**
+
+I founded IRCnet2 and work with fellow operators to keep its servers connected. The network supports encrypted connections and SASL authentication.
+
+[Network website](https://ircnet2.com/) &nbsp; · &nbsp; [Web chat](https://ircnet2.chat/)
+
+## [IRCnet SASL](https://www.ircnet.com/sasl)
+
+**SASL Team Member**
+
+I help maintain the authentication services that let users sign in to IRCnet as they connect.
+
+[IRCnet](https://ircnet.com/) &nbsp; · &nbsp; [SASL setup guide](https://www.ircnet.com/sasl) &nbsp; · &nbsp; [Register an account](https://sasl.ircnet.com/register)
+
+## [FREAKSHELLS](https://freakshells.net/)
+
+**Founder & Administrator**
+
+<p align="center">
+  <a href="https://freakshells.net/"><img src="FREAKSHELLS.png" width="380" alt="FREAKSHELLS"></a>
+</p>
+
+I run **FREAKSHELLS** as a hosted IRC service powered by [The Lounge](https://thelounge.chat/). Close your browser and your IRC session stays connected. Sign back in from your phone or desktop to pick up where you left off.
+
+[Website](https://freakshells.net/) &nbsp; · &nbsp; [Open web client](https://login.freakshells.net/) &nbsp; · &nbsp; [Create an account](https://register.freakshells.net/)
 
 ## [MATRIX for Irssi](https://github.com/emiksel/matrix-irssi)
 
-I built MATRIX to keep track of conversations across several IRC networks in one terminal. Fold a busy network down to a single line, jump to an unread mention, or double-click a nickname to start a private chat.
+**Creator & Developer**
+
+<p align="center">
+  <a href="https://matrix.ipv4.pl/"><img src="https://raw.githubusercontent.com/emiksel/matrix-irssi/v5.2.0/website/assets/social.jpg" width="380" alt="MATRIX for Irssi — Experience IRC differently"></a>
+</p>
+
+I built **MATRIX**, a Perl script for Irssi, to manage conversations across several IRC networks in one terminal. Fold a busy network down to one line, jump to an unread mention or double-click a nickname to start a private chat.
 
 [![MATRIX in action — a shared inbox for mentions and private messages beside an Irssi channel and nicklist](https://raw.githubusercontent.com/emiksel/matrix-irssi/v5.2.0/docs/media/inbox.gif)](https://matrix.ipv4.pl/#video)
 
