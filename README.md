@@ -18,19 +18,11 @@ IRCnet is one of the oldest and largest IRC networks. You can join a channel fro
 
 ## [FREAKSHELLS](https://freakshells.net/)
 
-<p align="center">
-  <a href="https://freakshells.net/"><img src="FREAKSHELLS.png" width="380" alt="FREAKSHELLS"></a>
-</p>
-
 **FREAKSHELLS** is a web IRC service powered by [The Lounge](https://thelounge.chat/). Your session stays connected when you close the browser, so you can pick up the conversation on another device.
 
 [Website](https://freakshells.net/) &nbsp; · &nbsp; [Web chat](https://login.freakshells.net/) &nbsp; · &nbsp; [Create an account](https://register.freakshells.net/)
 
 ## [MATRIX for Irssi](https://github.com/emiksel/matrix-irssi)
-
-<p align="center">
-  <a href="https://matrix.ipv4.pl/"><img src="https://raw.githubusercontent.com/emiksel/matrix-irssi/v5.2.0/website/assets/social.jpg" width="380" alt="MATRIX for Irssi — Experience IRC differently"></a>
-</p>
 
 **MATRIX** is a Perl script for Irssi that brings several IRC networks into one terminal view. A clickable sidebar groups channels by network, and a shared inbox collects mentions and private messages.
 
