@@ -26,6 +26,6 @@ IRCnet is one of the oldest and largest IRC networks. You can join a channel fro
 
 **MATRIX** is a Perl script for Irssi that brings several IRC networks into one terminal view. A clickable sidebar groups channels by network, and a shared inbox collects mentions and private messages.
 
-[![MATRIX channel management and nicklist in Irssi](https://raw.githubusercontent.com/emiksel/matrix-irssi/v5.3.1/docs/media/channel.jpg)](https://matrix.ipv4.pl/#video)
+[![MATRIX channel management and nicklist in Irssi](https://raw.githubusercontent.com/emiksel/matrix-irssi/v5.3.2/docs/media/channel.jpg)](https://matrix.ipv4.pl/#video)
 
-**[Website](https://matrix.ipv4.pl/)** &nbsp; · &nbsp; [Interactive demo](https://matrix.ipv4.pl/#demo) &nbsp; · &nbsp; [GitHub](https://github.com/emiksel/matrix-irssi) &nbsp; · &nbsp; [Download 5.3.1 FINAL](https://github.com/emiksel/matrix-irssi/releases/download/v5.3.1/matrix-5.3.1.pl) &nbsp; · &nbsp; [Watch the demo](https://matrix.ipv4.pl/#video) &nbsp; · &nbsp; [Commands](https://github.com/emiksel/matrix-irssi/blob/main/docs/commands.md)
+**[Website](https://matrix.ipv4.pl/)** &nbsp; · &nbsp; [Interactive demo](https://matrix.ipv4.pl/#demo) &nbsp; · &nbsp; [GitHub](https://github.com/emiksel/matrix-irssi) &nbsp; · &nbsp; [Download 5.3.2 FINAL](https://github.com/emiksel/matrix-irssi/releases/download/v5.3.2/matrix-5.3.2.pl) &nbsp; · &nbsp; [Watch the demo](https://matrix.ipv4.pl/#video) &nbsp; · &nbsp; [Commands](https://github.com/emiksel/matrix-irssi/blob/main/docs/commands.md)
