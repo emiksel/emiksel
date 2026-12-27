@@ -26,6 +26,6 @@ IRCnet is one of the oldest and largest IRC networks. You can join a channel fro
 
 **MATRIX** is a Perl script for Irssi that brings several IRC networks into one terminal view. A clickable sidebar groups channels by network, and a shared inbox collects mentions and private messages.
 
-[![MATRIX channel management and nicklist in Irssi](https://raw.githubusercontent.com/emiksel/matrix-irssi/v5.4.0/docs/media/5.4.0-channel.png)](https://matrixirc.org/#demo)
+[![MATRIX in action with a shared inbox for mentions and private messages in Irssi](https://raw.githubusercontent.com/emiksel/matrix-irssi/v5.4.0/docs/media/inbox.gif)](https://matrixirc.org/#demo)
 
 **[Website](https://matrixirc.org/)** &nbsp; · &nbsp; [Interactive demo](https://matrixirc.org/#interactive) &nbsp; · &nbsp; [GitHub](https://github.com/emiksel/matrix-irssi) &nbsp; · &nbsp; [Download 5.4.0 FINAL](https://github.com/emiksel/matrix-irssi/releases/download/v5.4.0/matrix-5.4.0.pl) &nbsp; · &nbsp; [Watch the demo](https://matrixirc.org/#demo) &nbsp; · &nbsp; [Commands](https://github.com/emiksel/matrix-irssi/blob/main/docs/commands.md)
